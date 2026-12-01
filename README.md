@@ -201,7 +201,7 @@ The tests check adding, marking done, removing, the errors for ids that don't ex
 - Error handling with `Result`, the `?` operator and `Box<dyn Error>`, with no `unwrap()` outside the tests
 - Unit tests with `#[test]` and `#[cfg(test)]`
 
-## What I'd do next
+## Next Steps
 
 - Make the full-screen view interactive: arrow keys to pick a task, space to mark it done, `d` to delete it. That means drawing inside a loop and redrawing after every key press. The `TodoList` methods would stay the same, and the view would just call them.
 - Add due dates and a command that lists overdue tasks.
